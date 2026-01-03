@@ -1,0 +1,20 @@
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_language"
+        android:title="@string/action_language"
+        android:orderInCategory="100"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_english"
+                android:title="@string/language_english" />
+            <item
+                android:id="@+id/action_zulu"
+                android:title="@string/language_zulu" />
+            <item
+                android:id="@+id/action_afrikaans"
+                android:title="@string/language_afrikaans" />
+        </menu>
+    </item>
+</menu>
